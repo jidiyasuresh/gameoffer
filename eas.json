@@ -14,13 +14,13 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://your-backend-url.onrender.com"
+        "EXPO_PUBLIC_API_URL": "https://gameoffer.onrender.com"
       }
     },
     "production": {
       "autoIncrement": true,
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://your-backend-url.onrender.com"
+        "EXPO_PUBLIC_API_URL": "https://gameoffer.onrender.com"
       }
     }
   },
