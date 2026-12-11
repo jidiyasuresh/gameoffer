@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "ગેમ ઑફર્સ",
+    "slug": "game-offers-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D0A22"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gameoffers.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "ગેમ ઑફર ક્લેઇમ કરતી વખતે તમારી પાત્રતા ચકાસવા માટે અમે તમારા લોકેશનનો ઉપયોગ કરીએ છીએ.",
+        "NSCameraUsageDescription": "ઑફર ક્લેઇમ માટે તમારો ફ્રન્ટ ફેસ ફોટો લેવા માટે કેમેરાની મંજૂરી જરૂરી છે."
+      }
+    },
+    "android": {
+      "package": "com.gameoffers.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D0A22"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-location",
+      "expo-camera",
+      "expo-status-bar"
+    ]
+  }
+}
